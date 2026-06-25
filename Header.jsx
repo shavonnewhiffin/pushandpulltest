@@ -5,6 +5,7 @@ const Header = () => {
   return (
     <header>
         <h1>I am the header</h1>
+      <h2> This is a test from a teammate</h2>
         {/* left */}
         <div>
           <Image 
